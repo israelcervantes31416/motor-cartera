@@ -11,7 +11,7 @@ observabilidad de producción.
 [![CodeQL](https://github.com/israelcervantes31416/motor-cartera/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/israelcervantes31416/motor-cartera/actions/workflows/codeql.yml)
 [![Release](https://img.shields.io/github/v/release/israelcervantes31416/motor-cartera)](https://github.com/israelcervantes31416/motor-cartera/releases/latest)
 [![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13%20%7C%203.14-3776AB)](pyproject.toml)
-[![Licencia](https://img.shields.io/badge/licencia-todos%20los%20derechos%20reservados-lightgrey)](LICENSE)
+[![Licencia](https://img.shields.io/badge/licencia-Apache%202.0-blue)](LICENSE)
 
 ![La app: el resumen de un corte sintético, con lo que publicó cada motor](docs/assets/overview.png)
 
@@ -314,8 +314,10 @@ Desde v1.0.0, cada versión sigue Semantic Versioning sobre la superficie que de
 [docs/versioning.md](docs/versioning.md), y cada release trae su OpenAPI, los SBOM de las imágenes,
 sus SHA-256 y su procedencia. Cada versión, de v0.1.0 a hoy, está en el [CHANGELOG](CHANGELOG.md).
 
+## Contribuciones
+
+Las contribuciones son bienvenidas. Si encuentras un defecto, abre un issue con un ejemplo reproducible; para cambios de alcance importante, propón primero el diseño en un issue. Usa únicamente datos sintéticos o públicos con permisos adecuados. Consulta [la guía de desarrollo](docs/desarrollo.md) para ejecutar las pruebas y [la política de seguridad](.github/SECURITY.md) para reportar vulnerabilidades.
+
 ## Licencia
 
-Todos los derechos reservados. El código es público para que se pueda leer y evaluar, pero no se
-concede licencia para copiarlo, modificarlo ni redistribuirlo sin permiso del autor. Ver
-[LICENSE](LICENSE).
+Copyright © 2026 Israel Cervantes Juárez. El código propio del proyecto se distribuye bajo la [Apache License 2.0](LICENSE). Las dependencias, datos externos y demás materiales de terceros conservan sus respectivas licencias y condiciones.
