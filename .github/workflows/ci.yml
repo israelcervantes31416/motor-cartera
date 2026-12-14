@@ -139,7 +139,7 @@ jobs:
       # La app web (web/), con el Node de web/.node-version y las versiones exactas de su
       # package-lock.json, sin scripts de instalacion.
       - name: Node para la app web
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: web/.node-version
           cache: npm
@@ -549,7 +549,7 @@ jobs:
           python3 scripts/prueba_de_humo.py --web http://localhost:8080 | tee humo_web.txt
 
       - name: Node para las pruebas E2E
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: web/.node-version
           cache: npm
@@ -723,7 +723,7 @@ jobs:
         run: python scripts/prueba_de_humo_produccion.py --contenedores --proyecto motor-cartera-produccion
 
       - name: Node para las pruebas E2E
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: web/.node-version
           cache: npm
